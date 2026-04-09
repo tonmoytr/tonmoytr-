@@ -4,25 +4,31 @@
 </p>
 
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Hi+👋%2C+I'm+Tonmoy+Roy;a+Front-End+Web+Developer;Thanks+for+visiting+my+profile!" alt="Typing SVG" />
-  </a>
-</h1>
-
----
-
-<p align="center">
-  <table align="center">
+<div align="center">
+  <table border="1">
     <tr>
       <td>
         <p align="center">
           <b>🚀 About Me</b><br>
-          I am a passionate Front-End Developer dedicated to building high-performance, responsive, and visually stunning web applications. With a strong foundation in the MERN stack and Next.js, I focus on writing clean, semantic code and creating seamless user experiences. Constant learning is my core philosophy, whether it's mastering new frameworks or optimizing existing workflows.
+          I am a <b>MERN Stack Developer</b> based in Dhaka, specializing in building responsive interfaces with <b>Next.js</b> and <b>Tailwind CSS</b>. 
+          I focus on writing clean, semantic HTML and creating efficient job trackers and dashboard tools. 
+          Currently, I'm diving deeper into backend automation and advanced React patterns.
         </p>
       </td>
     </tr>
   </table>
+</div>
+
+---
+
+<h3 align="left">📊 Coding Activity:</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tonmoytr&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="150" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tonmoytr&theme=tokyonight" alt="GitHub Streak" height="150" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tonmoytr&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
